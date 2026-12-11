@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "updated_at": "2026-12-12",
   "license": "CC0-1.0",
   "license_scope": "เฉพาะชุดข้อมูลที่เรียบเรียงขึ้นสำหรับคลังนี้ ไม่รวมเอกสาร รูปภาพ หรือเนื้อหาต้นฉบับปลายทาง",
@@ -23,7 +23,13 @@
         {
           "label": "สำนักงานพระพุทธศาสนาจังหวัดสิงห์บุรี",
           "url": "https://sbr.onab.go.th/th/content/category/detail/id/6/cid/9/iid/127202",
-          "type": "หน่วยงานรัฐที่ร่วมงาน"
+          "type": "หน่วยงานรัฐที่ร่วมงาน",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "พศจ. สิงห์บุรี",
+          "supports": "รายงานการมอบบ้านลำดับ 14–16 และภาพบันทึกกิจกรรม ภาพอย่างเดียวไม่ยืนยันจำนวนบ้าน",
+          "locator": "ย่อหน้ารายงานและหัวข้อ รูปภาพ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -47,7 +53,13 @@
         {
           "label": "สำนักงานพระพุทธศาสนาจังหวัดสงขลา",
           "url": "https://ska.onab.go.th/th/content/category/detail/id/9/iid/116558",
-          "type": "หน่วยงานรัฐที่ร่วมงาน"
+          "type": "หน่วยงานรัฐที่ร่วมงาน",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "พศจ. สงขลา",
+          "supports": "รายงานระบุถุงยังชีพ 400 ชุดและเงินสนับสนุน พร้อมภาพจากกิจกรรม ภาพอย่างเดียวไม่ยืนยันยอด",
+          "locator": "ย่อหน้ารายงานและหัวข้อ รูปภาพ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -72,18 +84,30 @@
         {
           "label": "มูลนิธิฉือจี้: รายงานการเปิดอาคาร",
           "url": "https://global.tzuchi.org/hualien-quake-survivors-move-into-integrated-new-homes",
-          "type": "ผู้ดำเนินงาน"
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "Tzu Chi Charity Foundation",
+          "supports": "ยืนยันการเปิดอาคาร 144 ยูนิตตามรายงาน และมีภาพอาคารกับกิจกรรมเปิด",
+          "locator": "ย่อหน้าที่ระบุ 112 ห้องแบบสตูดิโอ และ 32 ห้องแบบสองห้องนอน",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "มูลนิธิฉือจี้: ความร่วมมือกับเทศมณฑล",
           "url": "https://global.tzuchi.org/tzu-chi-partners-with-hualien-county-to-build-sturdy-homes-for-quake-survivors",
-          "type": "ผู้ดำเนินงาน"
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "มูลนิธิฉือจี้: ประวัติและสายสืบทอด",
           "url": "https://global.tzuchi.org/history",
           "type": "ผู้ดำเนินงาน",
-          "scope": "สายพุทธ"
+          "scope": "สายพุทธ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -108,12 +132,40 @@
         {
           "label": "หมู่บ้านพลัม: ชีวประวัติติช นัท ฮันห์",
           "url": "https://plumvillage.org/about/thich-nhat-hanh/biography",
-          "type": "องค์กรต้นสังกัด"
+          "type": "องค์กรต้นสังกัด",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "หมู่บ้านพลัม: ชีวประวัติฉบับขยาย",
           "url": "https://plumvillage.org/about/thich-nhat-hanh/biography/thich-nhat-hanh-full-biography",
-          "type": "องค์กรต้นสังกัด"
+          "type": "องค์กรต้นสังกัด",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "หมู่บ้านพลัม: สารคดี Happy Teachers Will Change the World",
+          "url": "https://plumvillage.org/mindfulness/films",
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "วิดีโอ",
+          "publisher": "Plum Village",
+          "supports": "บันทึกกิจกรรมอบรมครูที่แคนาดา เป็นตัวอย่างของงาน ไม่ใช่หลักฐานวัดผลนักเรียน",
+          "locator": "หัวข้อ Happy Teachers Will Change the World (2015)",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "หมู่บ้านพลัม: คู่มือสำหรับครู",
+          "url": "https://plumvillage.org/books/happy-teachers-change-the-world",
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "หนังสือ",
+          "publisher": "Plum Village",
+          "supports": "ยืนยันว่ามีคู่มือการนำแนวทางนี้ไปใช้ในสถานศึกษา",
+          "locator": "คำอธิบายหนังสือ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -138,12 +190,29 @@
         {
           "label": "โคปัน: การศึกษาของสำนัก",
           "url": "https://kopannunnery.org/about/our-nunnery/our-nunnery/",
-          "type": "ผู้ดำเนินงาน"
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "โคปัน: ประวัติสายสืบทอด",
           "url": "https://kopannunnery.org/about/our-lamas/our-lamas/",
-          "type": "ผู้ดำเนินงาน"
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "โคปัน: หน้าหลักสูตรวิชาสามัญ",
+          "url": "https://kopannunnery.org/education/nunnery-school/nunnery-school/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "เอกสารหลักสูตร",
+          "publisher": "Kopan Nunnery",
+          "supports": "ระบุวิชาและภาษาที่เปิดสอน ไม่ได้วัดผลการเรียน",
+          "locator": "ย่อหน้าหลักสูตร Nunnery School",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -167,7 +236,21 @@
         {
           "label": "ยูเนสโก: ทะเบียนจารึกวัดโพธิ์",
           "url": "https://www.unesco.org/en/memory-world/epigraphic-archives-wat-pho",
-          "type": "หน่วยงานขึ้นทะเบียน"
+          "type": "หน่วยงานขึ้นทะเบียน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ยูเนสโก: เอกสารเสนอขึ้นทะเบียนจารึกวัดโพธิ์",
+          "url": "https://media.unesco.org/sites/default/files/webform/mow001/thailand_epigraphic.pdf#page=1",
+          "type": "หน่วยงานขึ้นทะเบียน",
+          "format": "เอกสาร PDF",
+          "publisher": "UNESCO",
+          "supports": "อธิบายที่มา ขอบเขต และเนื้อหาของจารึก 1,431 ชิ้น",
+          "locator": "หน้า 1",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -192,7 +275,21 @@
         {
           "label": "วัดเชเชน: โครงการจัดพิมพ์คัมภีร์ทิเบต",
           "url": "https://shechen.org/wp/publications/tibetan-texts/",
-          "type": "ผู้ดำเนินงาน"
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "เชเชน: บัญชีโครงการจัดพิมพ์คัมภีร์",
+          "url": "https://shechen.org/wp/publications/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "เอกสารออนไลน์",
+          "publisher": "Shechen Publications",
+          "supports": "รายงานยอดตำราทิเบตที่จัดพิมพ์ ไม่ใช่ยอดไฟล์ดิจิทัลเปิดสาธารณะ",
+          "locator": "ส่วน Publications",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -217,13 +314,30 @@
         {
           "label": "วัดญาณเวศกวัน: พุทธธรรม ฉบับปรับขยาย",
           "url": "https://www.watnyanaves.net/th/book_detail/583",
-          "type": "ผู้เผยแพร่ต้นฉบับ"
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "วัดญาณเวศกวัน: ประวัติและสังกัด",
           "url": "https://www.watnyanaves.net/th/web_page/nyanavesakavan",
           "type": "ผู้เผยแพร่ต้นฉบับ",
-          "scope": "สังกัด"
+          "scope": "สังกัด",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "วัดญาณเวศกวัน: ต้นฉบับพุทธธรรม ฉบับปรับขยาย",
+          "url": "https://www.watnyanaves.net/uploads/File/books/pdf/buddhadhamma_extended_edition.pdf#page=2",
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "เอกสาร PDF",
+          "publisher": "วัดญาณเวศกวัน",
+          "supports": "แสดงตัวเล่มและประวัติการพิมพ์/จัดทำเป็นข้อมูลดิจิทัล",
+          "locator": "หน้า 2",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -248,18 +362,49 @@
         {
           "label": "ธนาคารแห่งประเทศไทย: ยอดรับบริจาคที่รายงานในปี 2562",
           "url": "https://www.bot.or.th/th/research-and-publications/articles-and-publications/articles/Article_13May2019.html",
-          "type": "หน่วยงานรับมอบ"
+          "type": "หน่วยงานรับมอบ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "ธนาคารแห่งประเทศไทย: การเก็บรักษาในคลังหลวง",
           "url": "https://www.bot.or.th/th/research-and-publications/reports/annual-report/Report2023/box8.html",
-          "type": "หน่วยงานรับมอบ"
+          "type": "หน่วยงานรับมอบ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         },
         {
           "label": "DLTV: ใบความรู้ประวัติหลวงตามหาบัว",
           "url": "https://dltv.ac.th/utils/files/download/67539#page=6",
           "type": "สื่อการศึกษา",
-          "scope": "สังกัด"
+          "scope": "สังกัด",
+          "format": "เอกสาร PDF",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ธปท.: ตารางรับมอบทองคำและเงินตราต่างประเทศ",
+          "url": "https://www.bot.or.th/content/dam/bot/documents/th/research-and-publications/reports/financial-report/financial-report-th/bot_gold_donation_outstanding.pdf#page=2",
+          "type": "หน่วยงานรับมอบ",
+          "format": "ตารางข้อมูล PDF",
+          "publisher": "ธนาคารแห่งประเทศไทย",
+          "supports": "แสดงยอดรับมอบรายครั้งและยอดสะสมถึง 18 พ.ค. 2566 ซึ่งเป็นคนละจุดตัดกับยอดปี 2562",
+          "locator": "หน้า 2 ตารางและหมายเหตุท้ายตาราง",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ไทยพีบีเอส: สารคดีหลวงตามหาบัว ผ้าป่ากู้วิกฤตชาติ",
+          "url": "https://www.thaipbs.or.th/program/TruthNeverDies/episodes/63660",
+          "type": "สื่อผู้ผลิตรายการ",
+          "format": "วิดีโอ",
+          "publisher": "ไทยพีบีเอส",
+          "supports": "เล่าที่มาและการระดมทองคำ ไม่ใช้แทนตารางรับมอบของ ธปท.",
+          "locator": "หน้ารายการตอน หลวงตามหาบัว ผ้าป่ากู้วิกฤตชาติ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     },
@@ -284,9 +429,24 @@
         {
           "label": "วัดเมตตาวนาราม: บัญชีหนังสือและสื่อธรรมะ",
           "url": "https://www.dhammatalks.org/Archive/uploads/Writings/ebooklist.pdf",
-          "type": "ผู้เผยแพร่ต้นฉบับ"
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "เอกสาร PDF",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "วัดเมตตาวนาราม: ไฟล์เสียงสวดและคำแปล",
+          "url": "https://www.dhammatalks.org/chant_index.html",
+          "type": "ผู้เผยแพร่ต้นฉบับ",
+          "format": "เสียงและเอกสาร",
+          "publisher": "Metta Forest Monastery",
+          "supports": "แสดงไฟล์เสียงสวดและสื่อสำหรับเรียนรู้ที่เผยแพร่จริง",
+          "locator": "หน้า Pali Chants",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
         }
       ]
     }
-  ]
+  ],
+  "evidence_policy": "แต่ละหลักฐานระบุชนิด แหล่งที่มา และเมื่อหาได้ จุดในต้นฉบับกับสิ่งที่ยืนยัน; ลิงก์ไม่ใช่สิทธิทำซ้ำ"
 }

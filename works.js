@@ -36,8 +36,12 @@
      list.innerHTML = shown.map(r=>{
        const id = "work-"+escape(r.id);
        const tags=r.tradition_tags.length?r.tradition_tags.map(t=>"<span>"+escape(t)+"</span>").join(""):"<small>ไม่ระบุสายพุทธหรือนิกาย</small>";
-       const evidence=r.sources.filter(s=>s.url.startsWith("https://")).map(s=>'<li><a href="'+escape(s.url)+'">'+escape(s.label)+'</a> <small>('+escape(s.type)+(s.scope?" · "+escape(s.scope):"")+')</small></li>').join("");
-       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>ผลที่รายงาน:</b> '+escape(r.result)+'</p><div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>หลักฐาน</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
+       const evidence=r.sources.filter(s=>s.url.startsWith("https://")).map(s=>{
+       const meta=[s.format,s.publisher||s.type,s.scope].filter(Boolean).map(escape).join(" · ");
+       const desc=[s.supports,s.locator?"ดูที่ "+s.locator:""].filter(Boolean).map(escape).join(" · ");
+       return '<li><a href="'+escape(s.url)+'">'+escape(s.label)+'</a> <small>('+meta+')</small>'+(desc?'<br><small>'+desc+'</small>':'')+'</li>';
+       }).join("");
+       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>ผลที่รายงาน:</b> '+escape(r.result)+'</p><div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>แฟ้มหลักฐานต้นฉบับ</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
      }).join("");
    };
    for (const key of ["พระ","วัด","คณะสงฆ์","องค์กรพุทธ"]) if(records.some(r=>r.type===key)) option(type,key);

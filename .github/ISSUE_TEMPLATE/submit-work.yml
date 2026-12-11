@@ -80,6 +80,14 @@ body:
       placeholder: https://
     validations:
       required: true
+  - type: textarea
+    id: evidence-details
+    attributes:
+      label: รายละเอียดภาพ วิดีโอ และหลักฐานอื่น
+      description: ใส่ลิงก์ต้นฉบับ ชนิดสื่อ ผู้เผยแพร่ วันที่ เลขหน้าหรือนาที และสิ่งที่ยืนยัน ถ้ามีสิทธิให้ระบุใบอนุญาต อย่าแนบไฟล์ที่มีข้อมูลส่วนตัวหรือไม่ทราบสิทธิ
+      placeholder: วิดีโอจากหน่วยงานต้นฉบับ | 02:15–03:10 | เห็นการส่งมอบ
+    validations:
+      required: false
   - type: checkboxes
     id: permission
     attributes:
