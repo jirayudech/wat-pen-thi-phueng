@@ -1,0 +1,89 @@
+name: ส่งผลงานพระ วัด และคณะสงฆ์
+description: ส่งผลงานที่เกิดขึ้นแล้วพร้อมหลักฐานสาธารณะ เพื่อเข้าคิวตรวจโดยคนและ AI
+title: "[ส่งผลงาน] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        แบบฟอร์มนี้สร้าง GitHub Issue **สาธารณะทันที** แต่ข้อมูลจะยังไม่ขึ้นในคลังผลงานจนกว่าจะผ่านการตรวจ
+        อย่าใส่ชื่อผู้รับความช่วยเหลือ เบอร์โทร ที่อยู่ส่วนบุคคล ข้อมูลเด็ก ผู้ป่วย เอกสารภายใน หรือรูปที่ไม่ได้รับอนุญาต
+  - type: input
+    id: actor
+    attributes:
+      label: ผู้ดำเนินงาน
+      description: ชื่อพระ วัด คณะสงฆ์ หรือองค์กรพุทธที่ทำงานนี้
+    validations:
+      required: true
+  - type: dropdown
+    id: actor-type
+    attributes:
+      label: ประเภทผู้ดำเนินงาน
+      options:
+        - พระ
+        - วัด
+        - คณะสงฆ์
+        - องค์กรพุทธ
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: หมวดผลงาน
+      options:
+        - การศึกษา
+        - ช่วยเหลือภัยพิบัติ
+        - เผยแผ่ธรรม
+        - สาธารณประโยชน์
+        - สาธารณสงเคราะห์
+        - อนุรักษ์องค์ความรู้
+        - อื่น ๆ (แอดมินพิจารณา)
+    validations:
+      required: true
+  - type: input
+    id: period
+    attributes:
+      label: ช่วงเวลา
+      placeholder: วันที่หรือช่วงปีที่ทำงานนี้จริง
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: ประเทศหรือพื้นที่
+      description: ระบุได้มากกว่าหนึ่งแห่ง ไม่ใช้แบ่งหน้า
+    validations:
+      required: true
+  - type: input
+    id: traditions
+    attributes:
+      label: แท็กสายพุทธหรือนิกาย
+      description: ระบุเฉพาะที่มีหลักฐานรองรับ จะเว้นว่างก็ได้
+  - type: textarea
+    id: summary
+    attributes:
+      label: ทำอะไร
+      description: สรุปด้วยคำของตนเอง ไม่คัดข้อความยาว ๆ
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: ผลที่เกิดขึ้นแล้ว
+      description: ระบุเวลา จำนวน และหน่วยตามเอกสาร หรือระบุว่าไม่มีข้อมูลตัวเลข
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: ลิงก์หลักฐานสาธารณะ
+      description: หนึ่งลิงก์ต่อบรรทัด อย่างน้อยหนึ่งแหล่ง การขึ้นเว็บอัตโนมัติต้องมีแหล่งอิสระประกอบ
+      placeholder: https://
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: ข้อตกลงการส่งข้อมูล
+      options:
+        - label: ฉันเข้าใจว่าการส่งเป็นสาธารณะ ไม่ได้ส่งข้อมูลส่วนตัว และอนุญาตให้นำข้อเท็จจริงที่เรียบเรียงใหม่ไปเผยแพร่ในชุดข้อมูลเปิด CC0
+          required: true
