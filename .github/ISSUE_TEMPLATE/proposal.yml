@@ -1,0 +1,23 @@
+name: เสนอโจทย์หรือหลักฐาน
+description: เสนอโจทย์วิจัย แหล่งข้อมูล หรือการทดลองที่วัดช่วยได้
+body:
+  - type: markdown
+    attributes:
+      value: "Issue นี้เป็นสาธารณะ: ห้ามใส่ชื่อ เบอร์ติดต่อ ข้อมูลสุขภาพ บัญชี หรือข้อมูลที่ไม่ได้รับอนุญาต"
+  - type: textarea
+    id: question
+    attributes:
+      label: โจทย์และพื้นที่ในระดับจังหวัดหรืออำเภอ
+      description: ใครได้รับผลกระทบ และอยากรู้หรือแก้อะไร
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: แหล่งข้อมูลและข้อจำกัด
+      description: ระบุลิงก์ วันที่ และสิ่งที่ยังไม่ทราบ
+  - type: textarea
+    id: measurement
+    attributes:
+      label: แนวทางทดลองและวิธีวัดผล
+      description: ระบุสิ่งที่จะทดลอง ผู้ที่ต้องยินยอม และตัวชี้วัด

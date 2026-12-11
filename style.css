@@ -1,0 +1,40 @@
+:root{--ink:#243b2a;--muted:#465748;--green:#254d31;--leaf:#dce9bf;--cream:#f9f6e9;--line:#dce2cb;--gold:#835023;--white:#fffefa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 "Noto Sans Thai",Tahoma,system-ui,sans-serif}
+[hidden]{display:none!important}
+a{color:var(--green);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a75a22;outline-offset:4px}
+.shell{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;top:-100px;left:15px;background:white;padding:10px;z-index:4}.skip:focus{top:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:15px;text-decoration:none;font-weight:700}
+.hero{display:grid;grid-template-columns:1.16fr minmax(0,.84fr);align-items:center;gap:clamp(30px,6vw,92px);padding-block:56px}
+.eyebrow{display:flex;align-items:center;gap:7px;color:var(--gold);font-weight:750;font-size:15px;margin:0 0 15px}
+.eyebrow i{width:8px;height:8px;border-radius:100%;background:#629243}
+h1,h2,h3,p{overflow-wrap:break-word}
+h1{font-size:clamp(42px,6.6vw,86px);line-height:1.19;margin:0;font-weight:850;letter-spacing:-.04em}
+h1 span{display:block;color:#4c7139;font-size:.52em;line-height:1.35;margin-top:.45em;letter-spacing:0}
+.lead,.sub{color:var(--muted);max-width:63ch}.lead{font-size:19px;margin-block:24px}
+.actions{display:flex;gap:12px 20px;flex-wrap:wrap;align-items:center}
+.primary{display:inline-flex;align-items:center;gap:12px;background:var(--green);color:white;text-decoration:none;border-radius:999px;padding:11px 20px;font-weight:750}
+.primary:hover{background:#346642}.quiet{font-weight:700}
+figure{margin:0}.heroart{display:block;width:100%;height:auto;border-radius:36px;border:8px solid #fff9e9;box-shadow:0 14px 40px #25442115}
+.band{background:#e6edce;border-block:1px solid #d8e2bd}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.steps p{margin:0;padding:16px 0;font-weight:700}.steps b{color:#785126;margin-right:.4em}
+.section{padding-block:clamp(36px,7vw,78px);scroll-margin-top:12px}
+h2{font-size:clamp(29px,4.2vw,49px);line-height:1.25;margin:0 0 12px}
+.sub{margin:0 0 22px}
+.tools{display:grid;gap:8px;margin-bottom:16px}.tools label{font-weight:750}
+input[type=search]{font:inherit;min-height:48px;width:min(100%,500px);padding:8px 14px;border:1px solid #7c906a;background:white;border-radius:12px;color:var(--ink)}
+.filters{display:flex;gap:7px;flex-wrap:wrap}.filters button{background:#fff;color:var(--ink);border:1px solid #bbc8ab;border-radius:999px;padding:7px 12px;min-height:44px;font:inherit;font-size:14px;cursor:pointer}.filters button[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+#count{font-size:14px;min-height:1.6em;color:var(--muted);margin:0}
+.grid,.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card,.sources article{padding:22px;background:var(--white);border:1px solid var(--line);border-radius:20px}
+.tag,.sources span{color:var(--gold);font-weight:750;font-size:14px;margin:0 0 6px}
+h3{margin:0;line-height:1.4;font-size:22px}.card p:not(.tag),.sources p{margin:9px 0 13px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:8px}summary{cursor:pointer;font-weight:750;color:var(--green);min-height:40px;padding-block:6px}
+.tint{background:#eef2dd}.timeline{padding-inline-start:25px;max-width:75ch}.timeline li{margin:12px 0}
+.footer{padding-block:26px;color:var(--muted)}.footer p{margin:4px 0}
+@media (max-width:700px){.shell{width:calc(100% - 36px)}.top{align-items:flex-start;flex-direction:column}nav{gap:7px 14px}nav a{font-size:13px}.hero{grid-template-columns:1fr;padding-block:32px;gap:24px}.heroart{max-width:445px;margin:auto;border-radius:25px}.steps{grid-template-columns:1fr;gap:0;padding-block:10px}.steps p{padding:3px 0}.grid,.sources{grid-template-columns:1fr}.card,.sources article{padding:18px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
