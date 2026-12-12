@@ -10,6 +10,7 @@
    {key:"groups",label:"กลุ่มที่ได้รับประโยชน์",detail:"เช่น ผู้ประสบภัย ครู และนักบวชหญิง ตามที่แหล่งข้อมูลระบุ",ids:["singburi-homes","watpho-flood","hualien-homes","wake-up-schools","kopan-education"]},
    {key:"community",label:"ชุมชนและการช่วยเหลือ",detail:"ตัวอย่าง: ส่งมอบถุงยังชีพ 400 ชุด จำนวนชุดไม่ใช่จำนวนคน",ids:["singburi-homes","watpho-flood","hualien-homes"]},
    {key:"society",label:"สังคมและประเทศ",detail:"ตัวอย่าง: ทองคำที่ ธปท. รายงานว่ารับมอบ ไม่ใช่การวัดผลต่อเศรษฐกิจ",ids:["phapa-national"]},
+   {key:"environment",label:"สิ่งแวดล้อม",detail:"เช่น การนำขวดกลับมาใช้และการดูแลป่าชุมชน ไม่รวมตัวเลขต่างหน่วยเข้าด้วยกัน"},
    {key:"knowledge",label:"ความรู้และวัฒนธรรม",detail:"ตัวอย่าง: จารึกวัดโพธิ์ 1,431 จารึกในชุดที่ขึ้นทะเบียน",ids:["watpho-inscriptions","shechen-texts","buddhadhamma","wat-metta-translations"]},
    {key:"learning",label:"การศึกษาและการเข้าถึงธรรมะ",detail:"ตัวอย่าง: การอบรมครูและสื่อธรรมะเปิดอ่านฟรี ยังไม่เท่ากับผลการเรียนรู้",ids:["wake-up-schools","kopan-education","buddhadhamma","wat-metta-translations"]}
  ];

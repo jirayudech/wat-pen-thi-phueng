@@ -3,7 +3,7 @@
   "updated_at": "2026-12-12",
   "license": "CC0-1.0",
   "license_scope": "เฉพาะชุดข้อมูลที่เรียบเรียงขึ้นสำหรับคลังนี้ ไม่รวมเอกสาร รูปภาพ หรือเนื้อหาต้นฉบับปลายทาง",
-  "coverage": "ชุดเริ่มต้นคัดจากหลักฐานสาธารณะ ไม่ใช่สำมะโนและใช้จัดอันดับไม่ได้",
+  "coverage": "ชุดข้อมูลคัดจากหลักฐานสาธารณะ ไม่ใช่สำมะโนผลงานทั้งหมดและไม่ใช้จัดอันดับ",
   "records": [
     {
       "id": "singburi-homes",
@@ -446,6 +446,344 @@
           "checked_at": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "chakdaeng-pet-robes",
+      "category": "สิ่งแวดล้อม",
+      "type": "วัด",
+      "actor": "วัดจากแดง",
+      "title": "นำขวดพลาสติกกลับมาใช้ทำผ้าไตรจีวร",
+      "period": "มีรายงานการดำเนินงาน ก.พ. 2563",
+      "countries": [
+        "ไทย"
+      ],
+      "tradition_tags": [],
+      "summary": "วัดจากแดงในสมุทรปราการรับขวดพลาสติกและทำงานกับภาคีเพื่อแปรรูปเป็นเส้นใยสำหรับผ้าไตรจีวร",
+      "result": "มีการรวบรวมและอัดขวดที่วัด และมีการนำผ้าจากเส้นใยรีไซเคิลมาตัดเย็บเป็นจีวร",
+      "notes": "ไม่ใช้ตัวเลขการรวบรวมช่วงใดช่วงหนึ่งเป็นยอดปัจจุบันหรือเป็นปริมาณขยะที่ไม่ลงแม่น้ำ",
+      "sources": [
+        {
+          "label": "รายงานเครือข่ายสิ่งแวดล้อมชุมชน",
+          "url": "https://www.onep.go.th/ebook/eurban/network_operations-book.pdf#page=96",
+          "type": "รายงานหน่วยงาน",
+          "format": "เอกสาร PDF",
+          "publisher": "สำนักงานนโยบายและแผนทรัพยากรธรรมชาติและสิ่งแวดล้อม",
+          "supports": "ระบุขั้นตอนรับขวดและนำมาแปรรูปเป็นจีวร",
+          "locator": "หน้า PDF 96 หัวข้อวัดจากแดง",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ข่าวภาคสนาม Reuters",
+          "url": "https://www.licas.news/2020/02/07/bottles-for-blessings-thai-buddhist-temple-recycles-plastics-into-robes/",
+          "type": "สื่ออิสระ",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "Reuters เผยแพร่ผ่าน LiCAS.news",
+          "supports": "รายงานจากจุดอัดขวดและการตัดเย็บ",
+          "locator": "ย่อหน้าเปิดเรื่องและคำบรรยายภาพ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "environment",
+          "community"
+        ]
+      }
+    },
+    {
+      "id": "samraong-monks-forest",
+      "category": "สิ่งแวดล้อม",
+      "type": "คณะสงฆ์",
+      "actor": "คณะสงฆ์วัด Samraong และชุมชน",
+      "title": "ร่วมดูแลป่าชุมชน Monks Community Forest",
+      "period": "ริเริ่มช่วงต้นทศวรรษ 2540",
+      "countries": [
+        "กัมพูชา"
+      ],
+      "tradition_tags": [],
+      "summary": "พระจากวัด Samraong และชุมชนในอุดรมีชัยร่วมดูแลแนวเขต จัดการลาดตระเวน และทำงานกับผู้เกี่ยวข้องในพื้นที่",
+      "result": "กรณีศึกษาระบุขอบเขตป่าชุมชน 18,261 เฮกตาร์",
+      "notes": "เป็นพื้นที่ในกรณีศึกษา ไม่ใช่พื้นที่ป่าที่เพิ่มขึ้นหรือผลสำรวจสภาพป่าปัจจุบัน",
+      "sources": [
+        {
+          "label": "กรณีศึกษา Monks Community Forest",
+          "url": "https://www.undp.org/sites/g/files/zskgke326/files/migration/kh/Case-study_Monks-Community-Forest_Eng.pdf#page=4",
+          "type": "กรณีศึกษา",
+          "format": "เอกสาร PDF",
+          "publisher": "UNDP Equator Initiative",
+          "supports": "ระบุขอบเขตและบทบาทพระกับชุมชน",
+          "locator": "หน้า PDF 4 หัวข้อ Background and Context",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "สัมภาษณ์ภาคสนาม Monks Community Forestry",
+          "url": "https://focus-cambodia.com/article/guardians-of-the-wild-a-conversation-with-venerable-tho-thoross/",
+          "type": "สื่ออิสระ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Focus Cambodia",
+          "supports": "รายงานพื้นที่ 18,261 เฮกตาร์และสัมภาษณ์ผู้ดูแลเรื่องการลาดตระเวน",
+          "locator": "ย่อหน้าเปิดเรื่องและบทสัมภาษณ์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "environment",
+          "community",
+          "society"
+        ]
+      }
+    },
+    {
+      "id": "khmer-palm-leaf-archive",
+      "category": "อนุรักษ์องค์ความรู้",
+      "type": "องค์กรพุทธ",
+      "actor": "A Khmer Buddhist Foundation ร่วมกับ Buddhist Digital Resource Center",
+      "title": "ทำคลังดิจิทัลต้นฉบับคัมภีร์ใบลานเขมร",
+      "period": "ดำเนินการแปลงข้อมูล 2562–2564",
+      "countries": [
+        "กัมพูชา"
+      ],
+      "tradition_tags": [],
+      "summary": "มูลนิธิสนับสนุน BDRC และภาคีให้แปลงภาพต้นฉบับภาคสนามและไมโครฟิล์มเป็นข้อมูลดิจิทัล",
+      "result": "เปิดเข้าถึงภาพต้นฉบับผ่านคลังดิจิทัล BDRC",
+      "notes": "ภาพหนึ่งภาพไม่เท่ากับคัมภีร์หนึ่งเล่ม ตัวเลขทุนไม่ใช่มูลค่าผลกระทบทางการศึกษา",
+      "sources": [
+        {
+          "label": "รายงานชุดต้นฉบับของ BDRC",
+          "url": "https://www.bdrc.io/blog/2021/12/23/dharma-jewels-online-the-bdrc-collections/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Buddhist Digital Resource Center",
+          "supports": "ระบุช่วงแปลงข้อมูลและวิธีเข้าถึง",
+          "locator": "หัวข้อ Khmer Manuscript Heritage Project",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "รายงานการให้ทุนของมูลนิธิ",
+          "url": "https://www.akhmerbuddhistfoundation.org/manuscripts",
+          "type": "ผู้สนับสนุนโครงการ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "A Khmer Buddhist Foundation",
+          "supports": "ยืนยันการให้ทุนและอ้างถึงคลังที่เปิดแล้ว",
+          "locator": "หัวข้อ Manuscripts Project",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "คลังต้นฉบับเขมร",
+          "url": "https://khmer-manuscripts.bdrc.io/static/aboutkm",
+          "type": "หลักฐานตัวผลงาน",
+          "format": "คลังดิจิทัล",
+          "publisher": "Buddhist Digital Resource Center",
+          "supports": "ช่องทางเข้าถึงตัวคลังที่เผยแพร่",
+          "locator": "หน้าเกี่ยวกับโครงการ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "knowledge",
+          "learning"
+        ]
+      }
+    },
+    {
+      "id": "bhutan-monastic-cricket",
+      "category": "การศึกษา",
+      "type": "คณะสงฆ์",
+      "actor": "คณะสงฆ์กลางภูฏาน ร่วมกับสมาคมคริกเก็ตภูฏานและ UNICEF",
+      "title": "จัดการแข่งขันคริกเก็ตสำหรับนักบวชจากสำนักเรียน",
+      "period": "6–7 ม.ค. 2569",
+      "countries": [
+        "ภูฏาน"
+      ],
+      "tradition_tags": [],
+      "summary": "โครงการ Cricket4All จัดการแข่งขันที่ทิมพูหลังจากจัดการฝึกในสำนักเรียนและสำนักภิกษุณี",
+      "result": "นักบวชจากสำนักเรียนและสำนักภิกษุณีลงแข่งขันจริง",
+      "notes": "แหล่งข่าวให้จำนวนผู้เข้าร่วมต่างกัน จึงไม่รวมยอด ไม่ใช้กิจกรรมเป็นหลักฐานว่าทักษะหรือสุขภาพดีขึ้น",
+      "sources": [
+        {
+          "label": "รายงานจากสมาคมคริกเก็ตภูฏาน",
+          "url": "https://cricketbhutan.org/chants-and-champions/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Bhutan Cricket Council Board",
+          "supports": "ระบุวัน สถานที่ และการจัดรอบแข่งขัน",
+          "locator": "ย่อหน้า Phase two",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ข่าวการแข่งขันจากสนาม",
+          "url": "https://www.bbs.bt/237518/",
+          "type": "สื่ออิสระ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Bhutan Broadcasting Service",
+          "supports": "รายงานการแข่งขันและผลรอบชิง แยกจากกิจกรรมฝึกก่อนหน้า",
+          "locator": "ย่อหน้ารายงานจากสนามและผลรอบชิง",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "groups",
+          "learning"
+        ]
+      }
+    },
+    {
+      "id": "tzuchi-maryland-food",
+      "category": "สาธารณสงเคราะห์",
+      "type": "องค์กรพุทธ",
+      "actor": "มูลนิธิพุทธฉือจี้ สาขาวอชิงตัน ดี.ซี.",
+      "title": "จัดจุดแจกอาหารแก่ครอบครัวในรัฐแมริแลนด์",
+      "period": "บริการตามรายการที่ตรวจ 12 ธ.ค. 2569",
+      "countries": [
+        "สหรัฐอเมริกา"
+      ],
+      "tradition_tags": [],
+      "summary": "ฉือจี้จัดจุดแจกอาหารที่โรงเรียน Rosa L. Parks Elementary School ในเขต Prince George’s",
+      "result": "มูลนิธิและเขตระบุว่ามีจุดแจกอาหารประจำที่โรงเรียนแห่งนี้",
+      "notes": "ไม่ได้ประเมินจำนวนผู้รับหรือความมั่นคงทางอาหาร และไม่ใช้ตารางในคลังเป็นประกาศการแจกครั้งถัดไป",
+      "sources": [
+        {
+          "label": "ช่องทางช่วยเหลือด้านอาหาร",
+          "url": "https://tzuchi.us/dc/food-assistance-programs",
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Tzu Chi USA",
+          "supports": "ระบุจุดให้ความช่วยเหลือและผู้มีสิทธิตามโครงการ",
+          "locator": "หัวข้อ Rosa L. Parks Elementary School",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "บัญชีหน่วยแจกอาหารของเขต",
+          "url": "https://www.princegeorgescountymd.gov/departments-offices/county-executive/federal-government-shutdown/food-and-basic-needs-clothing-medical-and-emergency",
+          "type": "หน่วยงานท้องถิ่น",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Prince George’s County",
+          "supports": "ระบุชื่อมูลนิธิและจุดแจกอาหารที่โรงเรียนเดียวกัน",
+          "locator": "หัวข้อ Non-Profit and Community Organizations Food Distribution",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "groups",
+          "community"
+        ]
+      }
+    },
+    {
+      "id": "tzuchi-la-fire-2025",
+      "category": "ช่วยเหลือภัยพิบัติ",
+      "type": "องค์กรพุทธ",
+      "actor": "มูลนิธิพุทธฉือจี้ สหรัฐอเมริกา",
+      "title": "ให้ความช่วยเหลือฉุกเฉินหลังไฟป่าลอสแอนเจลิส",
+      "period": "ม.ค.–ก.พ. 2568",
+      "countries": [
+        "สหรัฐอเมริกา"
+      ],
+      "tradition_tags": [],
+      "summary": "ทีมฉือจี้ทำงานในศูนย์ฟื้นฟูและจัดมอบบัตรช่วยค่าใช้จ่ายฉุกเฉินหลังไฟป่า",
+      "result": "มีการมอบบัตรช่วยค่าใช้จ่ายและให้บริการบรรเทาทุกข์ในพื้นที่",
+      "notes": "เอกสารเมืองยืนยันบทบาท ไม่ได้ตรวจรับรองยอดครัวเรือนที่มูลนิธิรายงาน จึงไม่รวมยอดใด",
+      "sources": [
+        {
+          "label": "รายงานการช่วยเหลือระยะแรก",
+          "url": "https://global.tzuchi.org/tzu-chi-usa-completes-first-phase-of-los-angeles-wildfire-relief-efforts",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "Tzu Chi Charity Foundation",
+          "supports": "ระบุการดำเนินงานและแจกบัตรฉุกเฉินระยะแรก",
+          "locator": "ย่อหน้าการแจกที่ Alhambra และ West Los Angeles",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "บริการศูนย์ฟื้นฟูภัยพิบัติ Westside",
+          "url": "https://emergency.lacity.gov/sites/g/files/wph1791/files/2025-01/Westside%20DRC%20-%20Menu%20of%20Services%20-%201.20.25.pdf#page=14",
+          "type": "หน่วยงานท้องถิ่น",
+          "format": "เอกสาร PDF",
+          "publisher": "City of Los Angeles",
+          "supports": "ระบุ Tzu Chi เป็นผู้ให้ความช่วยเหลือฉุกเฉิน",
+          "locator": "หน้า PDF 14 แถว Tzu Chi Foundation USA",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "รายงานช่วงเริ่มช่วยเหลือ",
+          "url": "https://www.taiwannews.com.tw/news/6016062",
+          "type": "สื่ออิสระ",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Taiwan News",
+          "supports": "รายงานการเข้าให้บริการในศูนย์ฟื้นฟูตามข้อมูลที่มีในขณะนั้น",
+          "locator": "ย่อหน้าการปฏิบัติงานในศูนย์",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "groups",
+          "community"
+        ]
+      }
+    },
+    {
+      "id": "tzuchi-sandy-2012",
+      "category": "ช่วยเหลือภัยพิบัติ",
+      "type": "องค์กรพุทธ",
+      "actor": "มูลนิธิพุทธฉือจี้ สหรัฐอเมริกา",
+      "title": "แจกบัตรช่วยค่าใช้จ่ายหลังพายุแซนดี",
+      "period": "ปลายปี 2555 เป็นต้นไป",
+      "countries": [
+        "สหรัฐอเมริกา"
+      ],
+      "tradition_tags": [],
+      "summary": "อาสาสมัครฉือจี้ทำงานกับหน่วยงานท้องถิ่นเพื่อช่วยเหลือผู้ประสบภัยในพื้นที่นิวยอร์กและใกล้เคียง",
+      "result": "มีการแจกบัตรเดบิตฉุกเฉินและสิ่งของบรรเทาทุกข์",
+      "notes": "แยกกรอบวงเงินที่ประกาศจากยอดจ่ายจริง ไม่ใช้รายการนี้ประมาณจำนวนคนที่ได้รับความช่วยเหลือ",
+      "sources": [
+        {
+          "label": "รายงานภารกิจหลังพายุแซนดี",
+          "url": "https://tzuchi.us/blog/sandy-hits-home",
+          "type": "ผู้ดำเนินงาน",
+          "format": "บทความหรือรายงานออนไลน์",
+          "publisher": "Tzu Chi USA",
+          "supports": "ระบุการแจกบัตรเดบิตกับการจัดอาหารและสิ่งของ",
+          "locator": "ย่อหน้าการแจกบัตรและสิ่งของ",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "label": "ประกาศความช่วยเหลือฉุกเฉิน",
+          "url": "https://comptroller.nyc.gov/wp-content/uploads/2013/07/PR12-11-123.pdf#page=1",
+          "type": "หน่วยงานท้องถิ่น",
+          "format": "เอกสาร PDF",
+          "publisher": "New York City Comptroller",
+          "supports": "ยืนยันว่าเริ่มแจกบัตรเดบิต อาหารและผ้าห่มแล้ว",
+          "locator": "หน้า PDF 1 ย่อหน้า Volunteers from the Buddhist Tzu Chi Foundation",
+          "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "impact": {
+        "dimensions": [
+          "groups",
+          "community"
+        ]
+      }
     }
   ],
   "evidence_policy": "แต่ละหลักฐานระบุชนิด แหล่งที่มา และเมื่อหาได้ จุดในต้นฉบับกับสิ่งที่ยืนยัน; ลิงก์ไม่ใช่สิทธิทำซ้ำ"
