@@ -5,20 +5,53 @@
 <link rel="icon" href="assets/leaf.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
 <style>
 #works{padding-bottom:3.5rem}#works h1{font-size:clamp(2.05rem,5vw,3.5rem);line-height:1.21;margin:.4em 0 .33em}#works h2{font-size:1.55rem;margin:1.25rem 0 .55rem}#works h3{font-size:1.12rem;margin:.8rem 0 .45rem}.w-intro{padding:2.5rem 0 1.5rem}.w-lead{max-width:66ch;font-size:1.13rem}.w-note{color:#435746;font-size:.92rem;max-width:80ch}.w-tools,.w-filters,.w-path,.w-tags{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.w-tools{margin:1rem 0}.w-filters>label{flex:1 1 12rem;font-weight:650}.w-filters>label:first-child{flex-basis:19rem}.w-filters input,.w-filters select{font:inherit;width:100%;min-width:0;min-height:2.7rem;padding:.45rem .65rem;background:#fffef8;color:#20392b;border:1px solid #9dad99;border-radius:.5rem;display:block}.w-tools a,.w-button{font:inherit;border:1px solid #657e67;background:#fdfbf4;color:#204530;border-radius:.55rem;padding:.52rem .78rem;cursor:pointer;line-height:1.45}.w-button:hover,.w-tools a:hover{background:#eaf1e4}.w-button[aria-pressed=true]{background:#234a32;color:#fff;border-color:#234a32}.w-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:.65rem}.w-grid button{text-align:left}.w-grid strong{display:block;font-size:1.3rem}.w-list{display:grid;gap:.75rem;margin-bottom:1.5rem}.w-card{background:#fffdf7;border:1px solid #c9d4c4;border-radius:.8rem;padding:.8rem 1rem;overflow-wrap:anywhere}.w-card summary{cursor:pointer;font-weight:700;font-size:1.13rem;color:#204530}.w-card[open]{border-color:#66856a}.w-card p{margin:.45rem 0}.w-tags span{background:#edf2e9;color:#2d4938;border-radius:2rem;padding:.12rem .55rem;font-size:.86rem}.w-path{margin:1rem 0 0;font-size:.91rem}.w-status{margin:.65rem 0}.w-sources{padding-inline-start:1.25rem}.w-sources a{overflow-wrap:anywhere}.w-notes{border-left:3px solid #a9bda4;padding-inline-start:.7rem}.w-card ul{margin:.3rem 0}.w-card small{color:#435746}.w-share{font-size:.88rem}
-</style><script defer src="works.js"></script></head>
+
+.w-top-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:1.15rem 0 .2rem}
+a.w-submit{display:inline-flex;align-items:center;gap:.65rem;color:#fff;background:#95330e;border:2px solid #95330e;border-radius:.7rem;padding:.66rem 1.15rem;min-height:3.1rem;font-size:1.11rem;font-weight:800;text-decoration:none;box-shadow:0 3px 0 #692507}
+a.w-submit:hover{background:#732807;border-color:#732807;text-decoration:underline}
+a.w-submit:focus-visible,.w-bar-row:focus-visible{outline:3px solid #344b86;outline-offset:4px}
+.w-impact{background:#f3f6ed;border:1px solid #c9d4c4;border-radius:1rem;padding:.6rem clamp(.85rem,3.5vw,1.55rem) 1.25rem;margin:0 0 1.6rem}
+#works .w-impact h2{margin-top:.65rem}
+.w-impact-total{display:flex;align-items:center;gap:.7rem 1rem;flex-wrap:wrap;margin:.8rem 0}
+.w-impact-total strong{color:#204530;font-size:1.1rem}
+.w-impact-bars{display:grid;gap:.38rem}
+.w-bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 2.6ch;align-items:center;gap:.65rem;text-align:left;min-height:2.8rem;background:#fffdf7}
+.w-bar-label{overflow-wrap:anywhere}.w-bar-count{text-align:right;font-variant-numeric:tabular-nums}
+.w-bar-track{width:100%;height:.65rem;border:0;border-radius:8px;overflow:hidden;background:#dce7d9;color:#427655;accent-color:#427655}
+.w-bar-track::-webkit-progress-bar{background:#dce7d9}.w-bar-track::-webkit-progress-value{background:#427655;border-radius:8px}.w-bar-track::-moz-progress-bar{background:#427655;border-radius:8px}
+.w-bar-row[aria-pressed=true] .w-bar-track::-webkit-progress-value{background:#adc9aa}.w-bar-row[aria-pressed=true] .w-bar-track::-moz-progress-bar{background:#adc9aa}
+.w-dimension-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.65rem;margin:1rem 0 1.2rem}
+.w-dimension-grid .w-button{text-align:left;display:flex;flex-direction:column;gap:.25rem;padding:.7rem .8rem;background:#fffdf7;min-height:6.15rem}
+.w-dimension-grid .w-button:hover{background:#eaf1e4}
+.w-dimension-grid .w-button[aria-pressed=true]{background:#234a32}
+.w-dimension-grid strong{display:block;font-size:1rem}
+.w-dimension-grid b{display:block;font-size:.95rem}
+.w-dimension-grid small{font-size:.84rem;line-height:1.4}
+.w-downloads{border-top:1px solid #b6c5b2;margin-top:2.35rem;padding-top:.5rem}
+@media(max-width:420px){.w-bar-row{gap:.42rem;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) 2.6ch;font-size:.9rem}.w-top-actions a:first-child{justify-content:center;width:100%}}
+</style><script defer src="works.js?v=impact-chart-2"></script></head>
 <body><a class="skip" href="#works">ข้ามไปเนื้อหา</a>
 <header class="shell top"><a class="brand" href="./"><img src="assets/leaf.svg" width="32" height="32" alt=""> วัดเป็นที่พึ่ง</a><nav aria-label="เมนูหลัก"><a href="./#questions">โจทย์วิจัย</a><a href="./#evidence">คลังหลักฐาน</a><a href="works.html" aria-current="page">คลังผลงาน</a></nav></header>
 <main id="works" class="shell">
 <section class="w-intro"><p class="eyebrow"><i></i> ข้อมูลเปิด · ชุดเริ่มต้น</p><h1>ผลงานพระ วัด และคณะสงฆ์</h1>
 <p class="w-lead">พระ วัด และคณะสงฆ์ช่วยชุมชนอย่างไรบ้าง? เลือกหมวดผลงาน แล้วกดดูว่าใครทำอะไร เกิดผลอะไร และอ้างอิงจากที่ไหน</p>
 <p class="w-note">รวมทุกสายพุทธและทุกประเทศในหน้าเดียว ประเทศและนิกายเป็นข้อมูลกำกับ ไม่ใช้แยกหน้าหรือจัดอันดับ</p>
-<div class="w-tools"><a href="works-data.csv" download>ดาวน์โหลด CSV</a><a href="works-data.json" download>ดาวน์โหลด JSON</a><a href="works-evidence.csv" download>ดาวน์โหลดแฟ้มหลักฐาน CSV</a><a href="works-submit.html">ส่งผลงาน</a><a href="#method">ที่มาและวิธีนับ</a></div></section>
-<section aria-labelledby="categories-title"><h2 id="categories-title">สำรวจตามหมวดผลงาน</h2><p class="w-note">ตัวเลขคือจำนวนรายการที่บันทึกไว้ในคลังนี้ เลือกหมวดเพื่อดูผู้ดำเนินงานและหลักฐาน</p><div id="category-list" class="w-grid"></div></section>
+<div class="w-top-actions"><a class="w-submit" href="works-submit.html">ส่งผลงานของท่าน <span aria-hidden="true">→</span></a><a href="#method">ที่มาและวิธีนับ</a></div></section>
+<section class="w-impact" id="impact-analysis" aria-labelledby="categories-title">
+<p class="eyebrow"><i></i> Impact Analysis</p><h2 id="categories-title">ภาพรวมผลที่รายงาน</h2>
+<p class="w-note">ดูว่างานที่เผยแพร่ส่งผลในมิติใดบ้าง แล้วกดเจาะถึงผลที่รายงานและหลักฐานต้นทาง หนึ่งผลงานอาจอยู่หลายมิติ จึงไม่ควรบวกยอดข้ามมิติ</p>
+<div class="w-dimension-grid" id="impact-dimensions" role="group" aria-label="มิติผลที่รายงาน"></div>
+<h3>กราฟจำนวนผลงานตามหมวด</h3>
+<p class="w-note">ความยาวแถบคือจำนวนผลงานตามตัวกรอง ไม่ใช่ยอดผู้ได้รับประโยชน์หรือขนาดผลกระทบระยะยาว</p>
+<div class="w-impact-total"><button class="w-button" type="button" id="chart-all" aria-pressed="true">ดูทุกหมวด</button><strong id="impact-total">กำลังเปิดข้อมูล…</strong></div>
+<div id="category-list" class="w-impact-bars" role="group" aria-label="กราฟจำนวนผลงานแยกตามหมวด"></div>
+</section>
 <section aria-labelledby="results-title"><h2 id="results-title">ค้นและเจาะรายละเอียด</h2>
 <div class="w-filters"><label>ค้นผลงาน<input id="works-search" type="search" placeholder="เช่น น้ำท่วม วัดโพธิ์ หรือชื่อพระ"></label><label>ประเภทผู้ดำเนินงาน<select id="works-type"><option value="">ทุกประเภท</option></select></label><label>ผู้ดำเนินงาน<select id="works-actor"><option value="">ทุกผู้ดำเนินงาน</option></select></label><button class="w-button" type="button" id="works-reset">ล้างตัวกรอง</button></div>
 <p class="w-path" id="works-path"></p><p class="w-status" id="works-status" role="status" aria-live="polite">กำลังเปิดข้อมูล…</p>
-<div class="w-list" id="works-list"></div><noscript><p>เปิด JavaScript เพื่อใช้ตัวกรอง หรือดาวน์โหลด CSV / JSON ด้านบนเพื่อดูข้อมูลทั้งหมด</p></noscript></section>
+<div class="w-list" id="works-list"></div><noscript><p>เปิด JavaScript เพื่อใช้ตัวกรอง หรือดาวน์โหลด CSV / JSON ท้ายหน้าเพื่อดูข้อมูลทั้งหมด</p></noscript></section>
 <section id="method"><h2>ที่มาและวิธีนับ</h2>
 <ul><li>หนึ่งรายการคือผลงานหนึ่งเรื่องหรือการส่งมอบหนึ่งครั้งที่ระบุขอบเขตชัดเจน ผลงานร่วมให้ลงเพียงหนึ่งรายการ ไม่ซ้ำนับตามผู้ร่วมงาน</li><li>แยกสิ่งที่ทำแล้วออกจากข้อจำกัดของหลักฐาน ตัวเลขต่างหน่วยหรือต่างช่วงเวลาไม่รวมกัน และไม่ตีความเป็นผลกระทบระยะยาว</li><li>นี่เป็นชุดเริ่มต้นที่คัดจากแหล่งสาธารณะ ไม่ใช่สำมะโนผลงานทั้งหมด ไม่ใช้เปรียบเทียบความดีหรือจัดอันดับหน่วยงาน ส่วนป้ายสายพุทธหรือนิกายที่ไม่มีข้อมูลอ้างอิงจะเว้นไว้</li><li>แฟ้มหลักฐานเชื่อมไปที่แหล่งเดิม ไม่คัดลอกสื่อโดยไม่มีสิทธิ และไม่ใช้ภาพหรือวิดีโอเพียงชิ้นเดียวยืนยันตัวเลข<br>ชุดข้อมูลที่เรียบเรียงนี้ใช้ <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> ไม่รวมสิทธิในเอกสารและเนื้อหาต้นทาง</li></ul>
-<p>มีผลงานหรือรายการที่ควรแก้ไข? <a href="works-submit.html">ดูวิธีส่งผลงานและคิวตรวจ</a> โดยไม่ใส่ข้อมูลส่วนตัวผู้รับความช่วยเหลือ</p></section></main>
+<p>มีผลงานหรือรายการที่ควรแก้ไข? <a href="works-submit.html">ดูวิธีส่งผลงานและคิวตรวจ</a> โดยไม่ใส่ข้อมูลส่วนตัวผู้รับความช่วยเหลือ</p></section>
+<section class="w-downloads" id="downloads" aria-labelledby="downloads-title"><h2 id="downloads-title">ดาวน์โหลดข้อมูล</h2><p class="w-note">ดาวน์โหลดชุดข้อมูลที่เผยแพร่แล้วและแฟ้มอ้างอิงต้นทาง</p><div class="w-tools"><a href="works-data.csv" download>ดาวน์โหลด CSV</a><a href="works-data.json" download>ดาวน์โหลด JSON</a><a href="works-evidence.csv" download>ดาวน์โหลดแฟ้มหลักฐาน CSV</a></div></section></main>
 <footer class="shell footer"><b>วัดเป็นที่พึ่ง</b><p>คลังข้อมูลเปิดและคลังวิจัย</p><a href="./">กลับหน้าหลัก</a></footer></body></html>
