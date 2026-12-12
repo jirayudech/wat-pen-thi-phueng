@@ -87,7 +87,8 @@
        return '<li><a href="'+escape(s.url)+'">'+escape(s.label)+'</a> <small>('+meta+')</small>'+(desc?'<br><small>'+desc+'</small>':'')+'</li>';
        }).join("");
        const people = validPeople(r) ? '<p><b>จำนวนคนที่รายงาน:</b> '+escape(r.impact.people_reached.count.toLocaleString("th"))+' คน ('+escape(r.impact.people_reached.period)+')</p>' : "";
-       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>ผลที่รายงาน:</b> '+escape(r.result)+'</p>'+people+'<div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>แฟ้มหลักฐานต้นฉบับ</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
+       const profile = typeof r.profile==="string" && /^teachers\/[a-z0-9-]+\.html$/.test(r.profile) ? '<p><a href="'+escape(r.profile)+'">ดูโปรไฟล์และติดตามฟังธรรม</a></p>' : "";
+       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>ผลที่รายงาน:</b> '+escape(r.result)+'</p>'+people+profile+'<div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>แฟ้มหลักฐานต้นฉบับ</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
      }).join("");
    };
    for (const key of ["พระ","วัด","คณะสงฆ์","องค์กรพุทธ"]) if(records.some(r=>r.type===key)) option(type,key);
