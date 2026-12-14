@@ -6,9 +6,10 @@
  const sort = (rows) => [...new Set(rows)].sort((a,b)=>a.localeCompare(b,"th"));
  const option = (el,t) => el.append(new Option(t,t));
  const dimensionDefs = [
-   {key:"people",label:"จำนวนคนที่เข้าถึง",detail:"นับเฉพาะจำนวนคนที่หลักฐานระบุ ไม่ใช้ยอดสิ่งของหรือยอดดูแทน"},
+   {key:"delivery",label:"สิ่งของและบริการที่ส่งมอบ",detail:"ดูผลตามหน่วยของแต่ละงาน เช่น ถุงยังชีพ 400 ชุด หรือบ้าน 3 หลัง",ids:["singburi-homes","watpho-flood","hualien-homes","tzuchi-maryland-food","tzuchi-la-fire-2025","tzuchi-sandy-2012","chulamanee-flood-kitchen","honokaa-community-meals","pathom-chedi-scholarships-2569","lotus-world-siem-reap","bitgoeul-scholarships","bogwangsa-education-fund","cuhk-buddhist-dictionary","srisudaram-relief","jogyesa-winter-kimchi","tay-ninh-rural-bridges","tzuchi-manila-eye-center","alhambra-food-recovery"]},
+   {key:"people",label:"จำนวนคนที่ยืนยันได้",detail:"นับเฉพาะจำนวนคนที่หลักฐานระบุ ไม่ใช้ยอดสิ่งของหรือยอดดูแทน"},
    {key:"groups",label:"กลุ่มที่ได้รับประโยชน์",detail:"เช่น ผู้ประสบภัย ครู และนักบวชหญิง ตามที่แหล่งข้อมูลระบุ",ids:["singburi-homes","watpho-flood","hualien-homes","wake-up-schools","kopan-education"]},
-   {key:"community",label:"ชุมชนและการช่วยเหลือ",detail:"ตัวอย่าง: ส่งมอบถุงยังชีพ 400 ชุด จำนวนชุดไม่ใช่จำนวนคน",ids:["singburi-homes","watpho-flood","hualien-homes"]},
+   {key:"community",label:"ชุมชนและการช่วยเหลือ",detail:"ตัวอย่าง: ส่งมอบถุงยังชีพ 400 ชุด จำนวนชุดไม่ใช่จำนวนคน",ids:["singburi-homes","watpho-flood","hualien-homes","thanh-hoa-volunteers","ngoc-chau-volunteers","srisudaram-relief","jogyesa-winter-kimchi","tay-ninh-rural-bridges","alhambra-food-recovery","tzuchi-manila-eye-center"]},
    {key:"society",label:"สังคมและประเทศ",detail:"ตัวอย่าง: ทองคำที่ ธปท. รายงานว่ารับมอบ ไม่ใช่การวัดผลต่อเศรษฐกิจ",ids:["phapa-national"]},
    {key:"environment",label:"สิ่งแวดล้อม",detail:"เช่น การนำขวดกลับมาใช้และการดูแลป่าชุมชน ไม่รวมตัวเลขต่างหน่วยเข้าด้วยกัน"},
    {key:"knowledge",label:"ความรู้และวัฒนธรรม",detail:"ตัวอย่าง: จารึกวัดโพธิ์ 1,431 จารึกในชุดที่ขึ้นทะเบียน",ids:["watpho-inscriptions","shechen-texts","buddhadhamma","wat-metta-translations"]},
@@ -36,6 +37,10 @@
      b.append(label,n,detail); $("impact-dimensions").append(b); dimensionButtons.set(d.key,{b,n});
      b.onclick=()=>{dimension=dimension===d.key?"":d.key;active="";type.value="";syncActors("");render();};
    }
+   const channels = document.createElement("p");
+   channels.className = "w-note";
+   channels.innerHTML = '<strong>ฐานผู้ติดตามงานเผยแผ่ธรรมะออนไลน์</strong> · ดูยอดผู้ติดตาม YouTube และวันที่ตรวจในโปรไฟล์ <a href="teachers/chaiwat.html">ครูบาชัยวัฒน์</a> · <a href="teachers/sinsap.html">หลวงตาสินทรัพย์</a> · <a href="teachers/tawan.html">พระอาจารย์ตะวัน</a> ยอดเป็นของแต่ละช่อง รวมผู้สอนทุกท่านในช่องนั้น แสดงแยกจากจำนวนผู้รับบริการโดยตรงและไม่บวกข้ามช่อง';
+   $("impact-dimensions").after(channels);
    const bars = new Map();
    for (const key of cats) {
      const b = document.createElement("button");
@@ -60,7 +65,7 @@
      for (const d of dimensionDefs) {
        const {b,n}=dimensionButtons.get(d.key);
        const count=records.filter(r=>hasDimension(r,d)).length;
-       n.textContent=count ? count+" ผลงานที่มีข้อมูล" : "ยังไม่มีข้อมูลจำนวนคน";
+       n.textContent=count ? count+" ผลงานที่มีข้อมูล" : "ยังไม่มีผลงานที่ยืนยันมิตินี้";
        b.setAttribute("aria-pressed",String(dimension===d.key));
      }
      const matching = records.filter(withinDimension).filter(r=>(!type.value || r.type===type.value) && (!actor.value || r.actor===actor.value) && query.every(q=>normalize([r.title,r.actor,r.summary,r.result,r.category,r.type,r.period,...r.countries,...r.tradition_tags].join(" ")).includes(q)));
@@ -77,7 +82,7 @@
      $("impact-total").textContent = matching.length+" ผลงานตามตัวกรอง · ทั้งคลัง "+records.length+" ผลงาน";
      const steps=[currentDimension()?.label,active||"ทุกหมวด",type.value,actor.value].filter(Boolean);
      path.textContent = "กำลังดู: "+steps.join(" › ");
-     status.textContent = shown.length ? "พบ "+shown.length+" จาก "+records.length+" ผลงานในคลัง" : dimension==="people" ? "ยังไม่มีจำนวนคนที่ยืนยันได้ในชุดข้อมูลนี้ ไม่ได้หมายความว่าไม่มีผู้ได้รับประโยชน์" : "ไม่พบผลงาน ลองเปลี่ยนคำค้นหรือล้างตัวกรอง";
+     status.textContent = shown.length ? "พบ "+shown.length+" จาก "+records.length+" ผลงานในคลัง" : dimension==="people" && !records.some(validPeople) ? "ยังไม่มีจำนวนคนที่ยืนยันได้ในชุดข้อมูลนี้ ไม่ได้หมายความว่าไม่มีผู้ได้รับประโยชน์" : "ไม่พบผลงาน ลองเปลี่ยนคำค้นหรือล้างตัวกรอง";
      list.innerHTML = shown.map(r=>{
        const id = "work-"+escape(r.id);
        const tags=r.tradition_tags.length?r.tradition_tags.map(t=>"<span>"+escape(t)+"</span>").join(""):"<small>ไม่ระบุสายพุทธหรือนิกาย</small>";
@@ -88,7 +93,7 @@
        }).join("");
        const people = validPeople(r) ? '<p><b>จำนวนคนที่รายงาน:</b> '+escape(r.impact.people_reached.count.toLocaleString("th"))+' คน ('+escape(r.impact.people_reached.period)+')</p>' : "";
        const profile = typeof r.profile==="string" && /^teachers\/[a-z0-9-]+\.html$/.test(r.profile) ? '<p><a href="'+escape(r.profile)+'">ดูโปรไฟล์และติดตามฟังธรรม</a></p>' : "";
-       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>ผลที่รายงาน:</b> '+escape(r.result)+'</p>'+people+profile+'<div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>แฟ้มหลักฐานต้นฉบับ</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
+       return '<details class="w-card" id="'+id+'"><summary>'+escape(r.title)+'</summary><p><small>'+escape(r.category)+' · '+escape(r.type)+' · '+escape(r.actor)+'</small></p><p><b>'+ (dimension==="delivery" ? "ของหรือบริการที่ส่งมอบ" : "ผลที่รายงาน") +'</b> '+escape(r.result)+'</p>'+people+profile+'<div><h3>ทำอะไร</h3><p>'+escape(r.summary)+'</p><p><b>ช่วงเวลา:</b> '+escape(r.period)+' · <b>พื้นที่:</b> '+escape(r.countries.join(", "))+'</p><div class="w-tags" aria-label="ป้ายสายพุทธและนิกาย">'+tags+'</div><h3>แฟ้มหลักฐานต้นฉบับ</h3><ul class="w-sources">'+evidence+'</ul><p class="w-notes"><small>'+escape(r.notes)+'</small></p><a class="w-share" href="#'+id+'">ลิงก์ตรงของผลงานนี้</a></div></details>';
      }).join("");
    };
    for (const key of ["พระ","วัด","คณะสงฆ์","องค์กรพุทธ"]) if(records.some(r=>r.type===key)) option(type,key);
