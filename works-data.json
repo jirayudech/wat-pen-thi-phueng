@@ -1668,6 +1668,208 @@
           "checked_at": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "tay-ninh-rural-bridges",
+      "category": "สาธารณสงเคราะห์",
+      "type": "องค์กรพุทธ",
+      "actor": "คณะพุทธศาสนาจังหวัด Tây Ninh และชุมชน",
+      "title": "เปิดสะพาน Hoàn Cầu และ Mỹ Thông",
+      "period": "9 ธ.ค. 2569",
+      "countries": [
+        "เวียดนาม"
+      ],
+      "tradition_tags": [],
+      "summary": "พระสงฆ์ช่วยประสานผู้สนับสนุนร่วมกับท้องถิ่นและชุมชน สะพาน Hoàn Cầu เปิดที่ Nhơn Ninh และสะพาน Mỹ Thông เปิดที่ Tân Thạnh",
+      "result": "เปิดสะพาน Hoàn Cầu และ Mỹ Thông",
+      "notes": "",
+      "sources": [
+        {
+          "label": "Phật Sự Online",
+          "url": "https://phatsuonline.vn/tay-ninh-khanh-thanh-hai-cau-giao-thong-nong-thon-trao-200-phan-qua-den-nguoi-dan-kho-khan-48",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานออนไลน์",
+          "supports": "Phật Sự Online · เปิดสะพาน Hoàn Cầu และ Mỹ Thông",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Báo Tây Ninh · Mỹ Thông",
+          "url": "https://baotayninh.vn/xa-tan-thanh-khanh-thanh-cau-giao-thong-nong-thon-355259.html",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "Mỹ Thông · รายงานพิธีเปิดสะพาน",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Báo Tây Ninh · Hoàn Cầu",
+          "url": "https://baotayninh.vn/nhon-ninh-khanh-thanh-cau-hoan-cau-tai-ap-nam-ngan-355256.html",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "Hoàn Cầu · รายงานพิธีเปิดสะพาน",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "tzuchi-manila-eye-center",
+      "category": "สุขภาพ",
+      "type": "องค์กรพุทธ",
+      "actor": "มูลนิธิพุทธฉือจี้ ฟิลิปปินส์",
+      "title": "บริการจักษุที่ศูนย์ฉือจี้ในมะนิลา",
+      "period": "2568–2569",
+      "countries": [
+        "ฟิลิปปินส์"
+      ],
+      "tradition_tags": [],
+      "summary": "ศูนย์ให้บริการตรวจตาและรักษาต้อกระจก หน่วยงานสวัสดิการสังคมฟิลิปปินส์บันทึกการร่วมช่วยให้ผู้สูงอายุเข้ารับการผ่าตัด",
+      "result": "บริการจักษุที่ศูนย์ฉือจี้ในมะนิลา",
+      "notes": "",
+      "sources": [
+        {
+          "label": "ศูนย์จักษุฉือจี้",
+          "url": "https://tzuchi.org.ph/what-we-do/medicine/eye-center/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานออนไลน์",
+          "supports": "ศูนย์จักษุฉือจี้ · บริการจักษุที่ศูนย์ฉือจี้ในมะนิลา",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "หน่วยงานสวัสดิการสังคม DSWD",
+          "url": "https://fo4a.dswd.gov.ph/2025/04/tzu-chi-medical-foundation-sponsors-eye-surgery-of-haven-for-the-elderly-residents/",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "หน่วยงานสวัสดิการสังคม DSWD · บริการจักษุที่ศูนย์ฉือจี้ในมะนิลา",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "บัญชีสถานพยาบาล PhilHealth",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ASC_022826.pdf#page=4",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสาร PDF",
+          "supports": "บัญชีสถานพยาบาล PhilHealth · บริการจักษุที่ศูนย์ฉือจี้ในมะนิลา",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "alhambra-food-recovery",
+      "category": "สาธารณสงเคราะห์",
+      "type": "องค์กรพุทธ",
+      "actor": "มูลนิธิพุทธฉือจี้ สหรัฐอเมริกา",
+      "title": "จุดรับและกระจายอาหารในอัลแฮมบรา",
+      "period": "ข้อมูลตรวจ ธ.ค. 2569",
+      "countries": [
+        "สหรัฐอเมริกา"
+      ],
+      "tradition_tags": [],
+      "summary": "อาสาสมัครจัดจุดแจกอาหารให้ชุมชน เมืองอัลแฮมบราระบุฉือจี้ในบัญชีเครือข่ายรับอาหารส่วนเกิน",
+      "result": "จุดรับและกระจายอาหารในอัลแฮมบรา",
+      "notes": "",
+      "sources": [
+        {
+          "label": "ฉือจี้สหรัฐฯ",
+          "url": "https://tzuchi.us/blog/tzu-chi-grocery-distributions-meet-community-needs-in-alhambra",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานออนไลน์",
+          "supports": "ฉือจี้สหรัฐฯ · จุดรับและกระจายอาหารในอัลแฮมบรา",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "เทศบาลอัลแฮมบรา",
+          "url": "https://alhambraca.gov/617/Food-Recovery-Program",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "เทศบาลอัลแฮมบรา · จุดรับและกระจายอาหารในอัลแฮมบรา",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "sudeoksa-pine-forest",
+      "category": "สิ่งแวดล้อม",
+      "type": "วัด",
+      "actor": "วัดซูด็อกซาและกรมป่าไม้เกาหลีใต้",
+      "title": "ประชุมภาคสนามเรื่องโรคเหี่ยวสนรอบวัด",
+      "period": "9 ธ.ค. 2569",
+      "countries": [
+        "เกาหลีใต้"
+      ],
+      "tradition_tags": [],
+      "summary": "วัดและหน่วยงานป่าไม้ร่วมพิจารณาสถานการณ์โรคในป่าสนที่เยซานและหารือวิธีป้องกัน",
+      "result": "ประชุมภาคสนามเรื่องโรคเหี่ยวสนรอบวัด",
+      "notes": "",
+      "sources": [
+        {
+          "label": "กรมป่าไม้เกาหลีใต้",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792980",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานออนไลน์",
+          "supports": "กรมป่าไม้เกาหลีใต้ · ประชุมภาคสนามเรื่องโรคเหี่ยวสนรอบวัด",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Buddhist Newspaper",
+          "url": "https://www.ibulgyo.com/news/articleView.html?idxno=445002",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "Buddhist Newspaper · ประชุมภาคสนามเรื่องโรคเหี่ยวสนรอบวัด",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "wbsc-colombo-anniversary",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "สภาสงฆ์พุทธโลก",
+      "title": "เปิดงานครบรอบ 60 ปีของสภาสงฆ์พุทธโลก",
+      "period": "พ.ย. 2569",
+      "countries": [
+        "ศรีลังกา"
+      ],
+      "tradition_tags": [],
+      "summary": "สภาฯ จัดพิธีเปิดงานที่โคลัมโบ มีผู้แทนคณะสงฆ์และประธานาธิบดีศรีลังกาเข้าร่วม",
+      "result": "เปิดงานครบรอบ 60 ปีของสภาสงฆ์พุทธโลก",
+      "notes": "",
+      "sources": [
+        {
+          "label": "สภาสงฆ์พุทธโลก",
+          "url": "https://www.wbsc2026.com/",
+          "type": "ผู้ดำเนินงาน",
+          "format": "รายงานออนไลน์",
+          "supports": "สภาสงฆ์พุทธโลก · เปิดงานครบรอบ 60 ปีของสภาสงฆ์พุทธโลก",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Newswire",
+          "url": "https://www.newswire.lk/2026/11/28/world-buddhist-sangha-councils-60th-anniversary-celebrations-begin-in-colombo/",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "Newswire · เปิดงานครบรอบ 60 ปีของสภาสงฆ์พุทธโลก",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "สำนักงานประธานาธิบดีศรีลังกา",
+          "url": "https://www.presidentsoffice.gov.lk/news/?slug=president-attends-inaugural-ceremony-of-the-60th-anniversary-of-the-world-buddhist-sangha-council",
+          "type": "แหล่งประกอบ",
+          "format": "รายงานออนไลน์",
+          "supports": "สำนักงานประธานาธิบดีศรีลังกา · เปิดงานครบรอบ 60 ปีของสภาสงฆ์พุทธโลก",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
     }
   ],
   "evidence_policy": "แต่ละหลักฐานระบุชนิด แหล่งที่มา และเมื่อหาได้ จุดในต้นฉบับกับสิ่งที่ยืนยัน; ลิงก์ไม่ใช่สิทธิทำซ้ำ"
