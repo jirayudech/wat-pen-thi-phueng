@@ -1870,6 +1870,45 @@
           "checked_at": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "ngoc-chau-volunteers",
+      "category": "สาธารณสงเคราะห์",
+      "type": "วัด",
+      "actor": "วัด Ngọc Châu (วัด Chặng) และแนวร่วมปิตุภูมิเวียดนาม ตำบล Cẩm Thủy",
+      "title": "วัด Ngọc Châu (วัด Chặng) เปิดกลุ่มอาสาพุทธช่วยชุมชน",
+      "period": "14 ธ.ค. 2569",
+      "countries": [
+        "เวียดนาม"
+      ],
+      "tradition_tags": [],
+      "summary": "คณะกรรมการวัดร่วมกับคณะกรรมการแนวร่วมปิตุภูมิเวียดนามประจำตำบล Cẩm Thủy จัดพิธีเปิดกลุ่มอาสาพุทธเพื่อการกุศลและมนุษยธรรมที่วัด Ngọc Châu จังหวัด Thanh Hóa",
+      "result": "เปิดกลุ่มอาสาพุทธ 1 กลุ่ม",
+      "notes": "วัด Phúc Tường และวัด Hoa Long เปิดกลุ่มตามรูปแบบเดียวกันในจังหวัด Thanh Hóa เมื่อวันที่ 8–9 ธ.ค. 2569",
+      "sources": [
+        {
+          "label": "Phật Sự Online",
+          "url": "https://phatsuonline.vn/thanh-hoa-chua-ngoc-chau-ra-mat-mo-hinh-to-tu-thien-nhan-dao-58",
+          "type": "สื่อคณะพุทธศาสนา",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "Phật Sự Online",
+          "supports": "ระบุวัน สถานที่ และหน่วยงานที่ร่วมเปิดกลุ่ม",
+          "locator": "ย่อหน้าเปิด",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Báo Thanh Hóa · Cẩm Thơ",
+          "url": "https://baothanhhoa.vn/chua-ngoc-chau-phat-huy-tinh-than-phat-giao-trong-hoat-dong-tu-thien-nhan-dao-312671.htm",
+          "type": "สื่อท้องถิ่น",
+          "format": "รายงานและภาพถ่าย",
+          "publisher": "Báo Thanh Hóa",
+          "supports": "ยืนยันพิธีเปิดกลุ่มอาสาที่วัด Ngọc Châu",
+          "locator": "ย่อหน้าเปิดและคำบรรยายภาพ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
     }
   ],
   "evidence_policy": "แต่ละหลักฐานระบุชนิด แหล่งที่มา และเมื่อหาได้ จุดในต้นฉบับกับสิ่งที่ยืนยัน; ลิงก์ไม่ใช่สิทธิทำซ้ำ"
