@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "license": "CC0-1.0",
   "license_scope": "เฉพาะชุดข้อมูลที่เรียบเรียงขึ้นสำหรับคลังนี้ ไม่รวมเอกสาร รูปภาพ หรือเนื้อหาต้นฉบับปลายทาง",
   "coverage": "ชุดข้อมูลคัดจากหลักฐานสาธารณะ ไม่ใช่สำมะโนผลงานทั้งหมดและไม่ใช้จัดอันดับ",
@@ -1132,6 +1132,540 @@
           "locator": "คำอธิบายคลิป",
           "access": "ลิงก์ไปต้นฉบับ ไม่ทำสำเนา",
           "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "nepal-federation-assembly",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "สหพันธ์พุทธเนปาล",
+      "title": "ประชุมใหญ่เครือข่ายวัดครั้งที่ 8",
+      "period": "7 ธ.ค. 2569",
+      "countries": [
+        "เนปาล"
+      ],
+      "tradition_tags": [],
+      "summary": "ผู้แทนวัดร่วมประชุมที่กาฐมาณฑุและรับฟังคำแนะนำภาษาเนปาล",
+      "result": "ประชุมใหญ่เครือข่ายวัดครั้งที่ 8",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานสถาบันของผู้ร่วมงาน Thangkar",
+          "url": "https://thangkar.net/news-events/h-e-khangser-rinpoche-was-invited-to-give-advice-at-the-nepal-buddhist-federations-conference-in-kathmandu-nepal-on-december-7th-202/",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Ecosphere News",
+          "url": "https://www.ecospherenews.com/detail/2763",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "luong-xuyen-reading",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "วัด",
+      "actor": "วัด Lưỡng Xuyên และคณะพุทธศาสนา Vĩnh Long",
+      "title": "เปิดมุมอ่านหนังสือและนิทรรศการประวัติศาสตร์",
+      "period": "10 ธ.ค. 2569",
+      "countries": [
+        "เวียดนาม"
+      ],
+      "tradition_tags": [],
+      "summary": "กรรมการวัดและคณะพุทธศาสนาจังหวัดร่วมกับแนวร่วมปิตุภูมิเปิดพื้นที่เรียนรู้เรื่องโฮจิมินห์ที่วัด",
+      "result": "เปิดมุมอ่านหนังสือและนิทรรศการประวัติศาสตร์",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานฝ่ายสื่อสารคณะพุทธศาสนาจังหวัด",
+          "url": "https://phatsuonline.vn/vinh-long-ra-mat-mo-hinh-khong-gian-van-hoa-ho-chi-minh-tai-chua-luong-xuyen-97",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Báo Vĩnh Long รายงานและภาพโดย Mỹ Nhân",
+          "url": "https://baovinhlong.com.vn/van-hoa-giai-tri/202612/ra-mat-mo-hinh-khong-gian-van-hoa-ho-chi-minh-3086a16/",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ngoa-van-heritage",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "คณะพุทธศาสนา Quảng Ninh",
+      "title": "สัปดาห์มรดกวัฒนธรรม Ngọa Vân",
+      "period": "8 ธ.ค. 2569",
+      "countries": [
+        "เวียดนาม"
+      ],
+      "tradition_tags": [],
+      "summary": "ผู้จัดเปิดงานที่ An Sinh และแนะนำหนังสือเกี่ยวกับมรดกพุทธจุ๊กลัมแก่ผู้ร่วมงาน",
+      "result": "สัปดาห์มรดกวัฒนธรรม Ngọa Vân",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานหน่วยท้องถิ่นที่เข้าร่วม",
+          "url": "https://www.quangninh.gov.vn/donvi/binhkhe/Trang/ChiTietTinTuc.aspx?nid=569",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "VOV4",
+          "url": "https://vov4.vov.vn/dan-toc-va-phat-trien/ngoa-van-lan-toa-gia-tri-di-san-phat-giao-truc-lam-536823.vov4",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "thanh-hoa-volunteers",
+      "category": "สาธารณสงเคราะห์",
+      "type": "วัด",
+      "actor": "วัด Phúc Tường และวัด Hoa Long",
+      "title": "ตั้งกลุ่มอาสาพุทธช่วยชุมชน",
+      "period": "8–9 ธ.ค. 2569",
+      "countries": [
+        "เวียดนาม"
+      ],
+      "tradition_tags": [],
+      "summary": "วัดทั้งสองร่วมกับหน่วยงานในจังหวัด Thanh Hóa เปิดกลุ่มอาสาเพื่อทำงานสาธารณสงเคราะห์",
+      "result": "ตั้งกลุ่มอาสาพุทธช่วยชุมชน",
+      "notes": "",
+      "sources": [
+        {
+          "label": "วัด Phúc Tường และวัด Hoa Long: เปิดกลุ่มอาสาพุทธเพื่อช่วยชุมชน",
+          "url": "https://phatsuthudo.vn/thanh-hoa-ra-mat-cac-mo-hinh-to-phat-tu-voi-hoat-dong-tu-thien-nhan-dao/",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "ข่าวท้องถิ่น Thanh Hóa",
+          "url": "https://baothanhhoa.vn/ra-mat-mo-hinh-to-phat-tu-voi-hoat-dong-tu-thien-nhan-dao-312108.htm",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "lotus-world-siem-reap",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "Lotus World",
+      "title": "ศูนย์ดูแลเด็กและสนับสนุนการศึกษาในเสียมราฐ",
+      "period": "2568–2569",
+      "countries": [
+        "กัมพูชา"
+      ],
+      "tradition_tags": [],
+      "summary": "ศูนย์ BWC ดำเนินงานดูแลเด็กและจัดการสนับสนุนด้านการศึกษา",
+      "result": "ศูนย์ดูแลเด็กและสนับสนุนการศึกษาในเสียมราฐ",
+      "notes": "",
+      "sources": [
+        {
+          "label": "Lotus World: ศูนย์ดูแลเด็กและสนับสนุนการศึกษา BWC ในเสียมราฐ",
+          "url": "https://www.lotusworld.or.kr/data/file/report_year/975017738_c43uxrDZ_91a612839996f0abdcad84d0b390836bf0500f50.pdf#page=5",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "BBS: รายงานภาคสนาม 10 ธ.ค. 2569",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123032",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "borigaram-agriculture",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "คณะสงฆ์",
+      "actor": "คณะสงฆ์โชกเยและ Dreaminus",
+      "title": "วิทยาลัยอาชีวะเกษตร Borigaram",
+      "period": "2569",
+      "countries": [
+        "แทนซาเนีย"
+      ],
+      "tradition_tags": [],
+      "summary": "วิทยาลัยในดาร์เอสซาลามมีหลักสูตรเกษตร พืชสวน และการผลิตสัตว์ตามคู่มือรับสมัครของหน่วยงานกำกับอาชีวศึกษา",
+      "result": "วิทยาลัยอาชีวะเกษตร Borigaram",
+      "notes": "",
+      "sources": [
+        {
+          "label": "คณะสงฆ์โชกเยและ Dreaminus: วิทยาลัยอาชีวะเกษตร Borigaram ในแทนซาเนีย",
+          "url": "https://jokb.org/bbs/content.php?co_id=viewTemple&wr_id=8208",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "คู่มือรับสมัคร NACTVET ปี 2569–2570 หน้า 20",
+          "url": "https://www.nactvet.go.tz/storage/public/files/GUIDEBOOK_FOR_ALL_2026_2027.pdf#page=20",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "bogwangsa-education-fund",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "เจ้าอาวาสวัดโพกวังซาและผู้บริจาค",
+      "title": "สมทบกองทุนการศึกษามหาวิทยาลัยดงกุก WISE",
+      "period": "9 ธ.ค. 2569",
+      "countries": [
+        "เกาหลีใต้"
+      ],
+      "tradition_tags": [],
+      "summary": "มหาวิทยาลัยที่คย็องจูรับเงินสมทบจากเจ้าอาวาสและทรัพย์สินจากผู้บริจาคเพื่อสนับสนุนการศึกษา",
+      "result": "สมทบกองทุนการศึกษามหาวิทยาลัยดงกุก WISE",
+      "notes": "",
+      "sources": [
+        {
+          "label": "เจ้าอาวาสวัดโพกวังซา (보광사) และผู้บริจาค: สมทบกองทุนการศึกษาที่มหาวิทยาลัยดงกุก WISE",
+          "url": "https://web.dongguk.ac.kr/article/wisenews/detail/521578",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "ข่าวท้องถิ่น Gyeongju News",
+          "url": "https://www.gjnews.com/news/view.php?idx=86280",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "bitgoeul-scholarships",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "ศูนย์พุทธศาสนาพิตโกอึล วัดฮวาออมซา",
+      "title": "ทุนค่าครองชีพสำหรับนักศึกษาดงกุก",
+      "period": "8 ธ.ค. 2569",
+      "countries": [
+        "เกาหลีใต้"
+      ],
+      "tradition_tags": [],
+      "summary": "ศูนย์พุทธศาสนาสนับสนุนทุนให้นักศึกษาที่เคยเรียนโรงเรียนชองกวัง มีพิธีมอบที่วิทยาเขตโซล",
+      "result": "ทุนค่าครองชีพสำหรับนักศึกษาดงกุก",
+      "notes": "",
+      "sources": [
+        {
+          "label": "ศูนย์พุทธศาสนาพิตโกอึล วัดฮวาออมซา (화엄사 빛고을포교원): สนับสนุนทุนค่าครองชีพนักศึกษา",
+          "url": "https://www.dongguk.edu/article/DEVFUND/detail/26767252",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "ข่าวลงชื่อผู้สื่อข่าวจาก Buddhist Newspaper",
+          "url": "https://www.ibulgyo.com/news/articleView.html?idxno=444934",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "bodhgaya-tipitaka-21",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "LBDFI และ ITCC–India",
+      "title": "เปิดงานสาธยายพระไตรปิฎกนานาชาติครั้งที่ 21",
+      "period": "2 ธ.ค. 2569",
+      "countries": [
+        "อินเดีย"
+      ],
+      "tradition_tags": [],
+      "summary": "ผู้จัดเปิดงานสาธยายพระไตรปิฎกบาลีที่มหาโพธิวิหาร พุทธคยา",
+      "result": "เปิดงานสาธยายพระไตรปิฎกนานาชาติครั้งที่ 21",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานร่วมงานและภาพจาก IBC",
+          "url": "https://ibcworld.org/events/view/184",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/patna/21st-international-tipitaka-chanting-ceremony-begins-in-bodh-gaya/amp_articleshow/136377359.cms",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "jogye-temple-forest-survey",
+      "category": "สิ่งแวดล้อม",
+      "type": "คณะสงฆ์",
+      "actor": "คณะสงฆ์โชกเยและกรมป่าไม้เกาหลีใต้",
+      "title": "เวทีนำเสนอผลสำรวจป่ารอบวัด",
+      "period": "10 ธ.ค. 2569",
+      "countries": [
+        "เกาหลีใต้"
+      ],
+      "tradition_tags": [],
+      "summary": "คณะสงฆ์และกรมป่าไม้จัดเวทีที่กรุงโซลเพื่อนำเสนอข้อมูลการสำรวจและหารือการดูแลป่ารอบวัด",
+      "result": "เวทีนำเสนอผลสำรวจป่ารอบวัด",
+      "notes": "",
+      "sources": [
+        {
+          "label": "คณะสงฆ์โชกเย (Jogye Order) และกรมป่าไม้เกาหลีใต้: เวทีแลกเปลี่ยนผลสำรวจป่ารอบวัด",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793215",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Geumgang News",
+          "url": "https://www.ggbn.co.kr/news/articleView.html?idxno=59601",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "kodaiji-guest-hall",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "วัด",
+      "actor": "วัดโคไดจิ",
+      "title": "เปิดอาคารรับรองหลังบูรณะที่เกียวโต",
+      "period": "14 พ.ย. 2569",
+      "countries": [
+        "ญี่ปุ่น"
+      ],
+      "tradition_tags": [],
+      "summary": "วัดเปิดอาคารรับรองให้ประชาชนเข้าชมหลังงานบูรณะแล้วเสร็จ",
+      "result": "เปิดอาคารรับรองหลังบูรณะที่เกียวโต",
+      "notes": "",
+      "sources": [
+        {
+          "label": "วัดโคไดจิ (Kōdai-ji): บูรณะอาคารรับรองและเปิดให้ประชาชนเข้าชม",
+          "url": "https://www.kodaiji.com/topi_kyakuden.html",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Kyoto Shimbun",
+          "url": "https://www.kyoto-np.com/en/video/RIs5T5MGgmM",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "cuhk-buddhist-dictionary",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "สถาบันพุทธศาสนาเพื่อมนุษยชาติฝอกวงซาน",
+      "title": "มอบพจนานุกรมพุทธฉบับภาษาอังกฤษ",
+      "period": "8 ธ.ค. 2569",
+      "countries": [
+        "จีน (ฮ่องกง)"
+      ],
+      "tradition_tags": [],
+      "summary": "มหาวิทยาลัยจีนแห่งฮ่องกงรับมอบพจนานุกรม และมีการบรรยายเกี่ยวกับงานพจนานุกรมในวันเดียวกัน",
+      "result": "มอบพจนานุกรมพุทธฉบับภาษาอังกฤษ",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานผู้มอบ",
+          "url": "https://www.fgsihb.org/news-event/news/TSNews-000505/?__locale=zh_TW",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "รายงานหลังงานของ CUHK",
+          "url": "https://www.arts.cuhk.edu.hk/cshb/en/%E3%80%90%E6%96%B0%E8%81%9E%E7%A8%BF%E3%80%91%E8%B7%A8%E8%AA%9E%E8%A8%80%E6%99%BA%E6%85%A7%E9%80%A3%E7%B5%90%E5%85%A8%E7%90%83%E5%AD%B8%E7%95%8C%EF%BC%9A%E3%80%8A%E4%BD%9B%E5%85%89%E5%A4%A7%E8%BE%AD/",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Buddhistdoor Global ลงชื่อ Craig Lewis, 11 ธ.ค.",
+          "url": "https://www.buddhistdoor.net/news/buddhist-studies-fo-guang-shan-donates-english-buddhist-dictionary-to-chinese-university-of-hong-kong/",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "84000-toh8",
+      "category": "การศึกษาและวัฒนธรรม",
+      "type": "องค์กรพุทธ",
+      "actor": "84000",
+      "title": "เผยแพร่คำแปลปรัชญาปารมิตาสูตรแสนโศลก",
+      "period": "2567–2569",
+      "countries": [
+        "ออนไลน์"
+      ],
+      "tradition_tags": [],
+      "summary": "โครงการเผยแพร่คำแปลภาษาอังกฤษเป็นรายบทในห้องอ่านหนังสือออนไลน์",
+      "result": "เผยแพร่คำแปลปรัชญาปารมิตาสูตรแสนโศลก",
+      "notes": "",
+      "sources": [
+        {
+          "label": "84000: คำแปลภาษาอังกฤษปรัชญาปารมิตาสูตรแสนโศลก (Toh 8)",
+          "url": "https://84000.co/translation/toh8",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Buddhistdoor 22 ก.ค. 2569",
+          "url": "https://www.buddhistdoor.net/news/online-dharma-84000-announces-new-translation-of-the-longest-sutra-in-the-tibetan-buddhist-canon/",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "srisudaram-relief",
+      "category": "สาธารณสงเคราะห์",
+      "type": "วัด",
+      "actor": "วัดศรีสุดารามและกรมการศาสนา",
+      "title": "มอบถุงยังชีพที่วัดศรีสุดาราม",
+      "period": "8 ธ.ค. 2569",
+      "countries": [
+        "ไทย"
+      ],
+      "tradition_tags": [],
+      "summary": "มีการส่งมอบถุงยังชีพที่วัดศรีสุดารามในเขตบางกอกน้อย กรุงเทพฯ",
+      "result": "มอบถุงยังชีพที่วัดศรีสุดาราม",
+      "notes": "",
+      "sources": [
+        {
+          "label": "รายงานจากสถาบันบัณฑิตพัฒนศิลป์ ผู้เข้าร่วมงาน",
+          "url": "https://www.bpi.ac.th/index.php/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C/%E0%B8%AA%E0%B8%9A%E0%B8%A8-%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9A%E0%B8%B3%E0%B9%80%E0%B8%9E%E0%B9%87%E0%B8%8D%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%AD%E0%B8%9A%E0%B8%96%E0%B8%B8%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B8%8A%E0%B8%B5%E0%B8%9E%E0%B8%96%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A5-%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B9%E0%B8%95%E0%B8%B4.html",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "เดลินิวส์",
+          "url": "https://www.dailynews.co.th/news/6422730/",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "jogyesa-winter-kimchi",
+      "category": "สาธารณสงเคราะห์",
+      "type": "วัด",
+      "actor": "วัดโชกเยซา",
+      "title": "มอบกิมจิช่วยชุมชนช่วงฤดูหนาว",
+      "period": "9 ธ.ค. 2569",
+      "countries": [
+        "เกาหลีใต้"
+      ],
+      "tradition_tags": [],
+      "summary": "วัดมอบกิมจิให้เขตจงโนในกรุงโซลเพื่อใช้ช่วยเหลือชุมชน",
+      "result": "มอบกิมจิช่วยชุมชนช่วงฤดูหนาว",
+      "notes": "",
+      "sources": [
+        {
+          "label": "ข่าวภาพ Edaily",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02774886645677208",
+          "type": "แหล่งหลัก",
+          "format": "เอกสารออนไลน์",
+          "supports": "รายละเอียดของกิจกรรม",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "BBS",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123891",
+          "type": "แหล่งประกอบ",
+          "format": "เอกสารออนไลน์",
+          "supports": "หลักฐานประกอบกิจกรรมที่ระบุ",
+          "access": "ลิงก์ไปต้นฉบับ",
+          "checked_at": "2026-12-14"
         }
       ]
     }
